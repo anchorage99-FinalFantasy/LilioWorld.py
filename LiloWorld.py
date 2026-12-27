@@ -11,6 +11,6 @@ print ("Now make me a weather converter that will convert Fahrenheit to Celsius.
 print()
 
 
-fahrenheit = float (input(" Enter temperature in Fahrenheit"))
+fahrenheit = float (input("Enter temperature in Fahrenheit to convert to Celsius: "))
 celsius = (fahrenheit - 32) * 5/9
 print (f" The temperature in Celsius is: {celsius:.2f} \n")
